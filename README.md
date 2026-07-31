@@ -2,4 +2,4 @@
 
 ## GitHub Stats
 
-![GREENAAPL's GitHub stats](https://github-stats-extended.vercel.app/api?username=GREENAAPL&show_icons=true&theme=buefy&hide_border=true&include_all_commits= true)
+![GREENAAPL's GitHub stats](https://github-stats-extended.vercel.app/api?username=GREENAAPL&show_icons=true&theme=buefy&hide_border=true&include_all_commits=true)
